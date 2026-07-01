@@ -29,6 +29,10 @@ esp32:
   framework:
     type: esp-idf
 
+dashboard_import:
+  package_import_url: github://alexis-y/SendspinZero/Sendspin_Zero-NO_Display-Analog.yaml@share-esphome
+  import_full_config: false
+
 logger:
   level: warn
 
